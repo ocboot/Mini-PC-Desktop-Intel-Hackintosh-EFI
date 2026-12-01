@@ -1,0 +1,106 @@
+{
+  "repo": "Mini-PC-Desktop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Mini PC Desktop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Mini PC Desktop Intel (12 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "mini",
+    "pc"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/迷你主机/Acer Veriton ES2735G",
+      "slug": "acer-veriton-es2735g-efi",
+      "title_en": "Acer Veriton ES2735G",
+      "folder": "Acer-Veriton-ES2735G",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/迷你主机/ASUS VC66-C",
+      "slug": "asus-vc66-c-efi",
+      "title_en": "ASUS VC66-C",
+      "folder": "ASUS-VC66-C",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/迷你主机/ASUS VC66-C2",
+      "slug": "asus-vc66-c2-efi",
+      "title_en": "ASUS VC66-C2",
+      "folder": "ASUS-VC66-C2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/迷你主机/零刻Beelink GTi12 GTi13 Ultra",
+      "slug": "beelink-gti12-ultra-efi",
+      "title_en": "Beelink GTi12 Ultra",
+      "folder": "Beelink-GTi12-Ultra",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/迷你主机/精英ECS SF110",
+      "slug": "ecs-sf110-efi",
+      "title_en": "ECS SF110",
+      "folder": "ECS-SF110",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/迷你主机/Epson ST190E",
+      "slug": "epson-st190e-efi",
+      "title_en": "Epson ST190E",
+      "folder": "Epson-ST190E",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/迷你主机/GIGABYTE GB-BRi5H-10210E",
+      "slug": "gigabyte-gb-bri5h-efi",
+      "title_en": "Gigabyte GB-BRi5H",
+      "folder": "Gigabyte-GB-BRi5H",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/迷你主机/GIGABYTE GB-BXi7-5500",
+      "slug": "gigabyte-gb-bxi7-5500-efi",
+      "title_en": "Gigabyte GB-BXi7-5500",
+      "folder": "Gigabyte-GB-BXi7-5500",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/迷你主机/铭凡U820",
+      "slug": "minisforum-u820-efi",
+      "title_en": "Minisforum U820",
+      "folder": "Minisforum-U820",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/迷你主机/MSI H310M-S03 (E-2176M)",
+      "slug": "msi-h310m-s03-efi",
+      "title_en": "MSI H310M",
+      "folder": "MSI-H310M",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/迷你主机/ZOTAC ZBOX MAGNUS EK71060",
+      "slug": "zotac-magnus-ek71060-efi",
+      "title_en": "ZOTAC ZBOX Magnus EK71060",
+      "folder": "ZOTAC-ZBOX-Magnus-EK71060",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/迷你主机/ZOTAC ZBOX-ECM73070C",
+      "slug": "zotac-ecm73070c-efi",
+      "title_en": "ZOTAC ZBOX-ECM73070C",
+      "folder": "ZOTAC-ZBOX-ECM73070C",
+      "version": "1.0.8"
+    }
+  ]
+}
